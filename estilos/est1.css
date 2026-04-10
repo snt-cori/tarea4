@@ -1,0 +1,33 @@
+.contenedor{
+    background-color: red;
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: " titulo titulo titulo"
+                         " menu menu menu"
+                         "cara1 cara2 carr"
+                         " pie pie pie"
+                                          ;
+
+}
+.titulo{
+    background-color: aquamarine;
+    grid-area: titulo;
+}
+.cara1{
+    background-color: aqua;
+    grid-area: cara1;
+
+}
+.cara2{
+    background-color: azure;
+    grid-area: cara2;
+}
+.carr{
+    background-color: azure;
+    grid-area: carr;
+}
+.pie{
+    background-color: azure;
+    grid-area: pie;
+}
